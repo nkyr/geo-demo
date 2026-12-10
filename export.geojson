@@ -1,0 +1,1157 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-10T14:42:40Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/902255193",
+      "properties": {
+        "@id": "way/902255193",
+        "description": "Stadium Hole 1",
+        "golf": "hole",
+        "handicap": "11",
+        "name": "Stadium 1",
+        "par": "4",
+        "ref": "1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3953623,
+            30.2001584
+          ],
+          [
+            -81.3953266,
+            30.202269
+          ],
+          [
+            -81.3950115,
+            30.2033438
+          ],
+          [
+            -81.3950063,
+            30.203364
+          ],
+          [
+            -81.3949269,
+            30.2036352
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/902255206",
+      "properties": {
+        "@id": "way/902255206",
+        "description": "Stadium Hole 2",
+        "golf": "hole",
+        "handicap": "15",
+        "name": "Stadium 2",
+        "par": "5",
+        "ref": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3955991,
+            30.2042657
+          ],
+          [
+            -81.3962068,
+            30.2019596
+          ],
+          [
+            -81.3963393,
+            30.200867
+          ],
+          [
+            -81.3963556,
+            30.2007322
+          ],
+          [
+            -81.3964533,
+            30.1999262
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/902255207",
+      "properties": {
+        "@id": "way/902255207",
+        "description": "Stadium Hole 3",
+        "golf": "hole",
+        "handicap": "17",
+        "name": "Stadium 3",
+        "par": "3",
+        "ref": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.396616,
+            30.1994215
+          ],
+          [
+            -81.3967671,
+            30.1994546
+          ],
+          [
+            -81.3982895,
+            30.1997896
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/902255217",
+      "properties": {
+        "@id": "way/902255217",
+        "description": "Stadium Hole 5",
+        "golf": "hole",
+        "handicap": "3",
+        "name": "Stadium 5",
+        "par": "4",
+        "ref": "5"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3988234,
+            30.1952588
+          ],
+          [
+            -81.3965772,
+            30.1949778
+          ],
+          [
+            -81.3958296,
+            30.1948842
+          ],
+          [
+            -81.3951918,
+            30.1945362
+          ],
+          [
+            -81.3951468,
+            30.1945116
+          ],
+          [
+            -81.3946528,
+            30.194242
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/902255218",
+      "properties": {
+        "@id": "way/902255218",
+        "description": "Stadium Hole 6",
+        "golf": "hole",
+        "handicap": "13",
+        "name": "Stadium 6",
+        "par": "4",
+        "ref": "6"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3949452,
+            30.1935632
+          ],
+          [
+            -81.3959024,
+            30.1929475
+          ],
+          [
+            -81.3968496,
+            30.1923382
+          ],
+          [
+            -81.3978358,
+            30.1915589
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/902255219",
+      "properties": {
+        "@id": "way/902255219",
+        "description": "Stadium Hole 7",
+        "golf": "hole",
+        "handicap": "1",
+        "name": "Stadium 7",
+        "par": "4",
+        "ref": "7"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3974692,
+            30.1908353
+          ],
+          [
+            -81.3952191,
+            30.1923177
+          ],
+          [
+            -81.3944052,
+            30.1927174
+          ],
+          [
+            -81.3943658,
+            30.1927339
+          ],
+          [
+            -81.3943385,
+            30.192743
+          ],
+          [
+            -81.3939378,
+            30.1929135
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/902255220",
+      "properties": {
+        "@id": "way/902255220",
+        "description": "Stadium Hole 8",
+        "golf": "hole",
+        "handicap": "7",
+        "name": "Stadium 8",
+        "par": "3",
+        "ref": "8"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3941156,
+            30.1920367
+          ],
+          [
+            -81.3919114,
+            30.1924537
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/902255221",
+      "properties": {
+        "@id": "way/902255221",
+        "description": "Stadium Hole 9",
+        "golf": "hole",
+        "handicap": "5",
+        "name": "Stadium 9",
+        "par": "5",
+        "ref": "9"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3921133,
+            30.1929826
+          ],
+          [
+            -81.3937142,
+            30.1947462
+          ],
+          [
+            -81.3942612,
+            30.1963222
+          ],
+          [
+            -81.3948207,
+            30.1970601
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/902255222",
+      "properties": {
+        "@id": "way/902255222",
+        "description": "Stadium Hole 10",
+        "golf": "hole",
+        "handicap": "12",
+        "name": "Stadium 10",
+        "par": "4",
+        "ref": "10"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3920419,
+            30.1986893
+          ],
+          [
+            -81.3898607,
+            30.1996756
+          ],
+          [
+            -81.389096,
+            30.2007762
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/902255223",
+      "properties": {
+        "@id": "way/902255223",
+        "description": "Stadium Hole 11",
+        "golf": "hole",
+        "handicap": "8",
+        "name": "Stadium 11",
+        "par": "5",
+        "ref": "11"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3876145,
+            30.2015849
+          ],
+          [
+            -81.388985,
+            30.1992716
+          ],
+          [
+            -81.3889404,
+            30.1976431
+          ],
+          [
+            -81.3892637,
+            30.1971395
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/902255224",
+      "properties": {
+        "@id": "way/902255224",
+        "description": "Stadium Hole 12",
+        "golf": "hole",
+        "handicap": "16",
+        "name": "Stadium 12",
+        "par": "4",
+        "ref": "12"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.388069,
+            30.1971208
+          ],
+          [
+            -81.3879451,
+            30.1974648
+          ],
+          [
+            -81.3874233,
+            30.1990779
+          ],
+          [
+            -81.3875849,
+            30.1998004
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/902255229",
+      "properties": {
+        "@id": "way/902255229",
+        "description": "Stadium Hole 13",
+        "golf": "hole",
+        "handicap": "18",
+        "name": "Stadium 13",
+        "par": "3",
+        "ref": "13"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3866059,
+            30.2011846
+          ],
+          [
+            -81.3865015,
+            30.1997423
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/902255230",
+      "properties": {
+        "@id": "way/902255230",
+        "description": "Stadium Hole 14",
+        "golf": "hole",
+        "handicap": "4",
+        "name": "Stadium 14",
+        "par": "4",
+        "ref": "14"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3860803,
+            30.1994344
+          ],
+          [
+            -81.3868176,
+            30.1980122
+          ],
+          [
+            -81.3872513,
+            30.1972146
+          ],
+          [
+            -81.3875287,
+            30.1968672
+          ],
+          [
+            -81.3878318,
+            30.195888
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/902255231",
+      "properties": {
+        "@id": "way/902255231",
+        "description": "Stadium 15",
+        "golf": "hole",
+        "handicap": "6",
+        "name": "Stadium 15",
+        "par": "4",
+        "ref": "15"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3877582,
+            30.1950199
+          ],
+          [
+            -81.3895064,
+            30.1961949
+          ],
+          [
+            -81.3901418,
+            30.1966265
+          ],
+          [
+            -81.3905828,
+            30.1977624
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/902255232",
+      "properties": {
+        "@id": "way/902255232",
+        "description": "Stadium Hole 16",
+        "golf": "hole",
+        "handicap": "10",
+        "name": "Stadium 16",
+        "par": "5",
+        "ref": "16"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.391852,
+            30.1981602
+          ],
+          [
+            -81.3910785,
+            30.1959509
+          ],
+          [
+            -81.3899937,
+            30.1949998
+          ],
+          [
+            -81.3896764,
+            30.1943752
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/902255233",
+      "properties": {
+        "@id": "way/902255233",
+        "description": "Stadium Hole 17",
+        "golf": "hole",
+        "handicap": "14",
+        "name": "Stadium 17",
+        "par": "3",
+        "ref": "17"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3901763,
+            30.1936662
+          ],
+          [
+            -81.3908673,
+            30.1946297
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/902255234",
+      "properties": {
+        "@id": "way/902255234",
+        "description": "Stadium Hole 18",
+        "golf": "hole",
+        "handicap": "2",
+        "name": "Stadium 18",
+        "par": "4",
+        "ref": "18"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3917812,
+            30.1945793
+          ],
+          [
+            -81.3927151,
+            30.1967776
+          ],
+          [
+            -81.3939078,
+            30.1976691
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/905172968",
+      "properties": {
+        "@id": "way/905172968",
+        "description": "Stadium Hole 4",
+        "golf": "hole",
+        "handicap": "9",
+        "name": "Stadium 4",
+        "par": "4",
+        "ref": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3990366,
+            30.1991912
+          ],
+          [
+            -81.3988423,
+            30.1987328
+          ],
+          [
+            -81.3987605,
+            30.19854
+          ],
+          [
+            -81.3986381,
+            30.1982513
+          ],
+          [
+            -81.398607,
+            30.1981778
+          ],
+          [
+            -81.3985875,
+            30.198132
+          ],
+          [
+            -81.3983807,
+            30.1976442
+          ],
+          [
+            -81.3981781,
+            30.1971664
+          ],
+          [
+            -81.3979827,
+            30.1961136
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1271558496",
+      "properties": {
+        "@id": "way/1271558496",
+        "golf": "hole",
+        "handicap": "7",
+        "name": "Valley 1",
+        "par": "5",
+        "ref": "1"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3996025,
+            30.1993257
+          ],
+          [
+            -81.3997182,
+            30.1974795
+          ],
+          [
+            -81.3993843,
+            30.1952144
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1271568379",
+      "properties": {
+        "@id": "way/1271568379",
+        "golf": "hole",
+        "handicap": "11",
+        "name": "Valley 2",
+        "par": "3",
+        "ref": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3993356,
+            30.1948146
+          ],
+          [
+            -81.3977851,
+            30.1943657
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1271572437",
+      "properties": {
+        "@id": "way/1271572437",
+        "golf": "hole",
+        "name": "Valley 3",
+        "par": "4",
+        "ref": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3965972,
+            30.194196
+          ],
+          [
+            -81.3985015,
+            30.1926302
+          ],
+          [
+            -81.3988648,
+            30.1921039
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1271572444",
+      "properties": {
+        "@id": "way/1271572444",
+        "golf": "hole",
+        "name": "Valley 4",
+        "par": "4",
+        "ref": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3991012,
+            30.1914306
+          ],
+          [
+            -81.3969652,
+            30.1900454
+          ],
+          [
+            -81.3957621,
+            30.1904235
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1271577254",
+      "properties": {
+        "@id": "way/1271577254",
+        "golf": "hole",
+        "name": "Valley 5",
+        "par": "3",
+        "ref": "5"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3953833,
+            30.1897986
+          ],
+          [
+            -81.3951517,
+            30.1885118
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341656541",
+      "properties": {
+        "@id": "way/1341656541",
+        "golf": "hole",
+        "name": "Valley 6",
+        "par": "4",
+        "ref": "6"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3945751,
+            30.1876771
+          ],
+          [
+            -81.3975846,
+            30.1884212
+          ],
+          [
+            -81.3985344,
+            30.1892212
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341656552",
+      "properties": {
+        "@id": "way/1341656552",
+        "golf": "hole",
+        "name": "West 2",
+        "par": "5",
+        "ref": "2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3772828,
+            30.1885901
+          ],
+          [
+            -81.3781694,
+            30.1902965
+          ],
+          [
+            -81.3787038,
+            30.1917875
+          ],
+          [
+            -81.3792336,
+            30.1923774
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341656553",
+      "properties": {
+        "@id": "way/1341656553",
+        "golf": "hole",
+        "handicap": "1",
+        "name": "West 3",
+        "par": "3",
+        "ref": "3"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3797985,
+            30.1923751
+          ],
+          [
+            -81.3795842,
+            30.1939744
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341656554",
+      "properties": {
+        "@id": "way/1341656554",
+        "golf": "hole",
+        "name": "West 4",
+        "par": "4",
+        "ref": "4"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3800309,
+            30.1942245
+          ],
+          [
+            -81.3797197,
+            30.1964241
+          ],
+          [
+            -81.3795527,
+            30.198045
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341656555",
+      "properties": {
+        "@id": "way/1341656555",
+        "golf": "hole",
+        "name": "west 5",
+        "par": "4",
+        "ref": "5"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3798488,
+            30.1983798
+          ],
+          [
+            -81.3772705,
+            30.1990594
+          ],
+          [
+            -81.376739,
+            30.1991124
+          ],
+          [
+            -81.3763872,
+            30.1991475
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341656556",
+      "properties": {
+        "@id": "way/1341656556",
+        "golf": "hole",
+        "name": "West 6",
+        "par": "3",
+        "ref": "6"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3753123,
+            30.1985333
+          ],
+          [
+            -81.3766024,
+            30.1971994
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341656557",
+      "properties": {
+        "@id": "way/1341656557",
+        "golf": "hole",
+        "name": "west 7",
+        "par": "4",
+        "ref": "7"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3771462,
+            30.1977365
+          ],
+          [
+            -81.3777224,
+            30.1956197
+          ],
+          [
+            -81.3777878,
+            30.194646
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341656558",
+      "properties": {
+        "@id": "way/1341656558",
+        "golf": "hole",
+        "name": "West 8",
+        "par": "4",
+        "ref": "8"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3774261,
+            30.1939574
+          ],
+          [
+            -81.3756088,
+            30.1925359
+          ],
+          [
+            -81.3746275,
+            30.1917842
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455229993",
+      "properties": {
+        "@id": "way/1455229993",
+        "golf": "hole",
+        "handicap": "4",
+        "name": "Valley 10",
+        "par": "4",
+        "ref": "10"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3991257,
+            30.201312
+          ],
+          [
+            -81.3986108,
+            30.204335
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455229994",
+      "properties": {
+        "@id": "way/1455229994",
+        "golf": "hole",
+        "handicap": "2",
+        "name": "Valley 18",
+        "par": "4",
+        "ref": "18"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.4014671,
+            30.2046018
+          ],
+          [
+            -81.4021153,
+            30.2026334
+          ],
+          [
+            -81.4016169,
+            30.2014752
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455229996",
+      "properties": {
+        "@id": "way/1455229996",
+        "golf": "hole",
+        "handicap": "13",
+        "name": "Valley 7",
+        "par": "4",
+        "ref": "7"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3992195,
+            30.1897506
+          ],
+          [
+            -81.4002399,
+            30.1911188
+          ],
+          [
+            -81.4009404,
+            30.1915729
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455229997",
+      "properties": {
+        "@id": "way/1455229997",
+        "golf": "hole",
+        "handicap": "9",
+        "name": "Valley 8",
+        "par": "5",
+        "ref": "8"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.4010009,
+            30.1919549
+          ],
+          [
+            -81.4014077,
+            30.1943279
+          ],
+          [
+            -81.4019159,
+            30.1959723
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455229998",
+      "properties": {
+        "@id": "way/1455229998",
+        "golf": "hole",
+        "handicap": "3",
+        "name": "Valley 9",
+        "par": "4",
+        "ref": "9"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.401851,
+            30.1964814
+          ],
+          [
+            -81.4023772,
+            30.1990008
+          ],
+          [
+            -81.4024785,
+            30.1999813
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455229999",
+      "properties": {
+        "@id": "way/1455229999",
+        "golf": "hole",
+        "handicap": "4",
+        "name": "Valley 11",
+        "par": "3",
+        "ref": "11"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -81.3978943,
+            30.2054419
+          ],
+          [
+            -81.3961087,
+            30.2063234
+          ]
+        ]
+      }
+    }
+  ]
+}
